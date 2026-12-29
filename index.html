@@ -1,0 +1,26 @@
+<!doctype html><html lang="ru" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RP-Helper</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#161615;--fg:#e4e1d8;--box:#20201e;--line:#4a4942;--acc:#d4a72c;--red:#e5604f}
+[data-theme=light]{--bg:#e9e8e2;--fg:#1b1b19;--box:#f4f3ee;--line:#a5a297;--acc:#1f5c48;--red:#a52a1c}
+*{box-sizing:border-box;margin:0;border-radius:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 'PT Sans',sans-serif;max-width:760px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--fg);padding-bottom:8px;margin-bottom:12px}
+h1{font-size:30px;user-select:none;touch-action:manipulation}h2,h3{margin:8px 0}
+button,input,textarea{font:inherit;color:inherit;background:var(--box);border:1px solid var(--line);padding:8px 12px}
+button{cursor:pointer}button.on{background:var(--fg);color:var(--bg)}button.main{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+input,textarea{width:100%;margin:4px 0}textarea{min-height:110px}:focus-visible{outline:2px solid var(--acc)}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0}nav button{white-space:nowrap}
+.item{border-bottom:1px solid var(--line);padding:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.msg{border:2px solid var(--acc);padding:8px 12px;margin:8px 0}
+.red,.err{color:var(--red)}
+.wheel{height:98px;overflow-y:auto;scroll-snap-type:y mandatory;padding:32px 0;border:1px solid var(--line)}
+.wheel button{display:block;width:100%;height:32px;padding:0;border:0;scroll-snap-align:center}
+dialog{background:var(--bg);color:var(--fg);border:2px solid var(--fg);width:min(92vw,520px);padding:16px;margin:auto}dialog::backdrop{background:#000a}
+.sk{height:44px;background:var(--line);margin:12px 0;animation:p 1s infinite alternate}@keyframes p{to{opacity:.3}}
+footer{display:flex;gap:16px;margin-top:40px}footer button{border:0;background:none;padding:0;text-decoration:underline}
+</style></head><body>
+<header><h1 id="logo">RP-Helper</h1><button data-a="settings">Настройки</button></header><div id="msgs"></div>
+<main id="main"><div class="sk"></div><div class="sk"></div></main>
+<footer><button data-a="offer">Оферта</button><button data-a="policy">Политика данных</button></footer>
+<dialog id="dlg"></dialog><script src="app.js"></script></body></html>
